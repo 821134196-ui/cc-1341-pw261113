@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-label="一次清池 vs 分段换代：等待与成本对比">
+<title>一次清池 vs 分段换代：等待与成本对比</title>
+<desc>四个负载场景下两种换代策略的突发作业 P95 等待（秒）与平均总成本（抽象单位），每场景两根柱：蓝=分段换代，橙=一次清池。</desc>
+<rect width="1040" height="560" fill="#fcfcfb"/>
+<style>text { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }</style>
+
+<text x="40.0" y="38.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#0b0b0b" text-anchor="start" font-weight="700" opacity="1.00">快照换代策略对比：等待与成本（12 个随机种子均值）</text>
+<rect x="40" y="55" width="14" height="14" rx="3" fill="#2a78d6"/>
+<text x="60.0" y="66.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600" opacity="1.00">分段换代 staged</text>
+<rect x="237" y="55" width="14" height="14" rx="3" fill="#eb6834"/>
+<text x="257.0" y="66.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600" opacity="1.00">一次清池 big-bang</text>
+<text x="56.0" y="90.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="700" opacity="1.00">切换窗口突发作业 P95 等待（越高越差）</text>
+<line x1="108" y1="366.0" x2="484" y2="366.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="100.0" y="370.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">0</text>
+<line x1="108" y1="303.0" x2="484" y2="303.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="100.0" y="307.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">200</text>
+<line x1="108" y1="240.0" x2="484" y2="240.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="100.0" y="244.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">400</text>
+<line x1="108" y1="177.0" x2="484" y2="177.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="100.0" y="181.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">600</text>
+<line x1="108" y1="114.0" x2="484" y2="114.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="100.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">800</text>
+<line x1="108" y1="366" x2="484" y2="366" stroke="#c3c2b7" stroke-width="1.2"/>
+<text x="62.0" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52514e" text-anchor="middle" transform="rotate(-90 62.0 240.0)">突发 P95 等待 (s)</text>
+<rect x="124.8" y="353.1" width="28.2" height="12.9" rx="3" fill="#2a78d6"><title>基线负载 / 分段换代: 41</title></rect>
+<rect x="157.0" y="291.4" width="28.2" height="74.6" rx="3" fill="#eb6834"><title>基线负载 / 一次清池: 237</title></rect>
+<text x="171.1" y="285.4" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">237</text>
+<text x="155.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">基线负载</text>
+<rect x="218.8" y="331.7" width="28.2" height="34.3" rx="3" fill="#2a78d6"><title>慢克隆 / 分段换代: 109</title></rect>
+<text x="232.9" y="325.7" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">109</text>
+<rect x="251.0" y="270.1" width="28.2" height="95.9" rx="3" fill="#eb6834"><title>慢克隆 / 一次清池: 305</title></rect>
+<text x="265.1" y="264.1" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">305</text>
+<text x="249.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">慢克隆</text>
+<rect x="312.8" y="328.2" width="28.2" height="37.8" rx="3" fill="#2a78d6"><title>配额紧张 / 分段换代: 120</title></rect>
+<text x="326.9" y="322.2" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">120</text>
+<rect x="345.0" y="285.1" width="28.2" height="80.9" rx="3" fill="#eb6834"><title>配额紧张 / 一次清池: 257</title></rect>
+<text x="359.1" y="279.1" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">257</text>
+<text x="343.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">配额紧张</text>
+<rect x="406.8" y="284.6" width="28.2" height="81.4" rx="3" fill="#2a78d6"><title>高峰波 / 分段换代: 258</title></rect>
+<text x="420.9" y="278.6" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">258</text>
+<rect x="439.0" y="198.5" width="28.2" height="167.5" rx="3" fill="#eb6834"><title>高峰波 / 一次清池: 532</title></rect>
+<text x="453.1" y="192.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">532</text>
+<text x="437.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">高峰波</text>
+<text x="560.0" y="90.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="700" opacity="1.00">平均总成本（越低越省）</text>
+<line x1="612" y1="366.0" x2="988" y2="366.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="604.0" y="370.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">0.0</text>
+<line x1="612" y1="303.0" x2="988" y2="303.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="604.0" y="307.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">10.0</text>
+<line x1="612" y1="240.0" x2="988" y2="240.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="604.0" y="244.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">20.0</text>
+<line x1="612" y1="177.0" x2="988" y2="177.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="604.0" y="181.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">30.0</text>
+<line x1="612" y1="114.0" x2="988" y2="114.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="604.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400" opacity="1.00">40.0</text>
+<line x1="612" y1="366" x2="988" y2="366" stroke="#c3c2b7" stroke-width="1.2"/>
+<text x="566.0" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52514e" text-anchor="middle" transform="rotate(-90 566.0 240.0)">成本（抽象货币单位）</text>
+<rect x="628.8" y="260.1" width="28.2" height="105.9" rx="3" fill="#2a78d6"><title>基线负载 / 分段换代: 16.8</title></rect>
+<text x="642.9" y="254.1" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">16.8</text>
+<rect x="661.0" y="261.6" width="28.2" height="104.4" rx="3" fill="#eb6834"><title>基线负载 / 一次清池: 16.6</title></rect>
+<text x="675.1" y="255.6" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">16.6</text>
+<text x="659.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">基线负载</text>
+<rect x="722.8" y="256.9" width="28.2" height="109.1" rx="3" fill="#2a78d6"><title>慢克隆 / 分段换代: 17.3</title></rect>
+<text x="736.9" y="250.9" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">17.3</text>
+<rect x="755.0" y="258.5" width="28.2" height="107.5" rx="3" fill="#eb6834"><title>慢克隆 / 一次清池: 17.1</title></rect>
+<text x="769.1" y="252.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">17.1</text>
+<text x="753.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">慢克隆</text>
+<rect x="816.8" y="262.3" width="28.2" height="103.7" rx="3" fill="#2a78d6"><title>配额紧张 / 分段换代: 16.5</title></rect>
+<text x="830.9" y="256.3" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">16.5</text>
+<rect x="849.0" y="264.0" width="28.2" height="102.0" rx="3" fill="#eb6834"><title>配额紧张 / 一次清池: 16.2</title></rect>
+<text x="863.1" y="258.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">16.2</text>
+<text x="847.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">配额紧张</text>
+<rect x="910.8" y="180.1" width="28.2" height="185.9" rx="3" fill="#2a78d6"><title>高峰波 / 分段换代: 29.5</title></rect>
+<text x="924.9" y="174.1" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">29.5</text>
+<rect x="943.0" y="184.8" width="28.2" height="181.2" rx="3" fill="#eb6834"><title>高峰波 / 一次清池: 28.8</title></rect>
+<text x="957.1" y="178.8" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif, ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="600" opacity="1.00">28.8</text>
+<text x="941.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#0b0b0b" text-anchor="middle" font-weight="600" opacity="1.00">高峰波</text>
+<text x="56.0" y="536.0" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#898781" text-anchor="start" font-weight="400" opacity="1.00">柱高为跨种子均值，柱顶直接标注数值；标准差与逐运行数据见 reports/comparison.csv 与 comparison.md。配色经色觉障碍校验（相邻对 CVD ΔE 24.7）。</text>
+</svg>

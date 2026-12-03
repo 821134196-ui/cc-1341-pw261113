@@ -1,0 +1,6 @@
+# 本项目仅使用 Python 3.11 标准库（unittest / argparse / json / csv /
+# xml.etree / heapq / random / dataclasses / pathlib / subprocess …）。
+# 无需安装任何第三方依赖：
+#
+#   python3 --version   # 需 3.11+
+#   python3 run_all.py
